@@ -1,0 +1,344 @@
+{
+  "intro": {
+    "eyebrow": "TUTEDUDE PRESENTS",
+    "title": "THE NATION WANTS TO DESIGN",
+    "subtitle": "Tutedude Ka Sabse Un-Serious, Lekin Dangerously Accurate UI/UX & Graphic Design Quiz Show",
+    "hostMeta": "Hosted by Vijay Sharma • All Student Panelists + Audience Chat",
+    "coldOpen": "Good evening Tutedude! Aaj raat hum woh sawaal poochhenge jo har client subah 11 baje aur har designer raat ke 3 baje khud se poochhta hai — 'Yeh design approve kaise ho gaya?!'\n\nAaj koi Auto-Layout ka gyaan nahi hoga, koi 'Empathize-Define-Ideate' ki slide nahi chalegi. Aaj hum un real-life billion-dollar design kaands ka post-mortem karenge jinhone poori industry ka dimaag kharab kar diya.",
+    "ctaText": "Let's Play Round 1 →",
+    "rules": [
+      {
+        "title": "A, B, C, D Options",
+        "desc": "Har real-life design kaand ke 4 options milenge. Sahi jawab par full points!"
+      },
+      {
+        "title": "Steal Ka Mauka (+5)",
+        "desc": "Galat jawab diya toh next panelist answer steal karke bonus points le sakta hai."
+      },
+      {
+        "title": "Confidently Wrong Bonus (+5)",
+        "desc": "Jawab galat ho par explanation client pitch jaisi hilarious aur confident ho, toh Host ki marzi se +5 Comedy Bonus!"
+      }
+    ]
+  },
+  "r1": [
+    {
+      "id": "r1q1",
+      "tag": "Panelist",
+      "headline": "The Rainbow 🌈",
+      "incident": "In 2009 Google ke Visual Design Lead Douglas Bowman ne apni high-paying job se gusse mein resign kar diya aur ek famous blog post likha. Unke resignation ka sabse ajeeb reason kya tha?",
+      "options": [
+        "Google unhe apni favourite Comic Sans font use nahi karne de raha tha",
+        "Engineers ne Google links aur ads ke 41 Shades of blue ka A/B test karwaya",
+        "Larry Page ne bola tha 'logo thoda aur bada kar do'",
+        "Unhe Figma ki jagah MS Paint mein wireframe banane bola gaya tha"
+      ],
+      "correctIndex": 1,
+      "punchline": "41 shades of blue! Hum yahan ek hex code choose karne mein 2 ghante lagate hain, Google ne 41 test kar daale. Par plot twist suno — us ek micro blue tweak se Google ko har saal $200 Million extra ad revenue mila! Data vs. Design ki sabse famous ladai.",
+      "takeaway": "Designers argue with taste; businesses decide with conversion data. Dono ka balance seekhna zaroori hai."
+    },
+    {
+      "id": "r1q2",
+      "tag": "Panelist 2",
+      "headline": "Surya Putra Chips",
+      "incident": "In 2010 SunChips (Frito-Lay) ne duniya ka pehla 100% plant-based, compostable chips packet launch kiya. Brilliant sustainability design — par 18 mahine mein unhe yeh bag wapas lena pada. Kyun?",
+      "options": [
+        "Bag khulne se pehle hi supermarket shelf pe decompose hoke mitti ban jata tha",
+        "Uska print itna dull tha ki logon ko laga chips expire ho chuke hain",
+        "Bag ka material bohot loud crinkle krta tha",
+        "Bag ke upar nutrition table galat chhap gaya tha"
+      ],
+      "correctIndex": 2,
+      "punchline": "95 decibels! Ek US Air Force pilot ne literally cockpit mein decibel meter laga ke test kiya tha — chips ka packet jet engine ko takkar de raha tha! Raat ko 2 baje kitchen se chhup ke snacks lena impossible ho gaya tha.",
+      "takeaway": "Great UX sirf visuals nahi, sensory context (sound, touch, environment) bhi hota hai."
+    },
+    {
+      "id": "r1q3",
+      "tag": "Panelist 3",
+      "headline": "Ads Between My Feelings",
+      "incident": "In 2014 Spotify ke users lagatar complain kar rahe the ki unka Shuffle button broken hai, kyunki ek hi artist ke 2–3 gaane lagatar baj jaate the. Jab Spotify engineers ne check kiya, toh asli problem kya nikli?",
+      "options": [
+        "Unka Shuffle button sach mein sirf alphabetical order mein bajata tha",
+        "Algorithm mathematically too random tha ",
+        "Label companies ne paise deke apna artist repeat karwaya tha",
+        "Shuffle sirf premium users ke liye kaam karta tha"
+      ],
+      "correctIndex": 1,
+      "punchline": "Socho! Humara dimaag itna ajeeb hai ki agar Arijit Singh ke 2 gaane saath aa jayein, toh hum bolte hain 'app kharab hai'. Toh Spotify ne literally ek fake-randomness algorithm banaya taaki humein feel ho ki woh random hai!",
+      "takeaway": "Perceived UX always beats mathematical perfection. User ko kya feel hota hai, wahi sach hai."
+    },
+    {
+      "id": "r1q4",
+      "tag": "Backup • Panelist 1",
+      "headline": "Daya se darwaza nhi toota",
+      "incident": "IKEA - 50 saal tak IKEA ne apne iconic catalog mein Futura font use kiya. 2009 mein unhone chupchaap font badal ke Verdana kar diya — jiske baad duniya bhar ke designers ne online petitions chalayi aur Time Magazine tak ne cover kiya. IKEA ne aisa kyun kiya tha?",
+      "options": [
+        "Unke founder ko Futura ka 'a' pasand nahi aata tha",
+        "Unhe ek sasta universally compatible font chahiye tha sasti licensing fees ke saath",
+        "Futura ke creator ne IKEA ko ban kar diya tha",
+        "Unka designer galti se Ctrl+A karke default font maar baitha tha"
+      ],
+      "correctIndex": 1,
+      "punchline": "Graphic designers sadkon pe aa gaye the ki 'ek screen font ko print catalog mein kaise daal diya?!' IKEA bola — 'Bhai ₹500 ki table bech rahe hain, typography award nahi jeetna!' (Baad mein 2019 mein woh Noto Sans par shift ho gaye).",
+      "takeaway": "Brand typography sirf aesthetics nahi — global scalability, web rendering, aur licensing economics bhi hai."
+    },
+    {
+      "id": "r1q5",
+      "tag": "Backup • Panelist 2",
+      "headline": "Designer Chowk",
+      "incident": "In 2008 Airbnb ke founders (dono design school graduates!) $40,000 ke karze mein doobe the aur koi investor paise nahi de raha tha. Apni company bachane ke liye unhone kya design karke becha?",
+      "options": [
+        "Limited-edition political cereal boxes ",
+        "Ek 'Rent-a-Sofa' board game",
+        "Custom printed bedsheets jinpe Wi-Fi password likha hota tha",
+        "Startup founders ke liye anti-stress pillows"
+      ],
+      "correctIndex": 0,
+      "punchline": "₹300 ka cornflakes ₹3,200 mein bech diya sirf killer packaging design se! $30,000 kama liye, aur Y Combinator ke Paul Graham ne unhe fund isliye kiya kyunki — 'Agar yeh log $40 mein cereal bech sakte hain, toh strangers ko ek dusre ke ghar pe bhi sula denge!'",
+      "takeaway": "Packaging, storytelling, aur scrappy design thinking literally companies ko zinda rakh sakti hai."
+    },
+    {
+      "id": "r1q6",
+      "tag": "Backup • Panelist 3",
+      "headline": "Nike",
+      "incident": "In 1971 graphic design student Carolyn Davidson ne Nike ka Swoosh design kiya aur sirf $35 ($2/hour) charge kiye. Jab founder Phil Knight ne pehli baar yeh logo dekha, toh unka exact reaction kya tha?",
+      "options": [
+        "\"Yeh masterpiece hai, mera ghar le lo!\"",
+        "\"I don't love it, but maybe it'll grow on me.\"",
+        "\"Yeh tick mark toh school teacher copy check karte waqt banati hai, change karo.\"",
+        "\"Isko thoda aur pop karo aur 3D shadow daalo.\""
+      ],
+      "correctIndex": 1,
+      "punchline": "Typical client energy since 1971! 'Pyaar nahi hua, par theek hai rakh lete hain.' Par happy ending suno — 1983 mein Nike ne Carolyn ko surprise party di, ek gold Swoosh ring aur 500 shares gift kiye, jinki value aaj $1 Million+ se zyada hai!",
+      "takeaway": "Great logos pehle din iconic nahi lagte — consistent brand building unhe iconic banati hai."
+    }
+  ],
+  "r2": [
+    {
+      "id": "r2t1",
+      "category": "Font Ka Murder",
+      "incident": "Duniya ki highest-grossing movie Avatar ($2.9 Billion) ke title aur subtitles mein ek free, widely-hated Microsoft system font use kiya gaya tha — jiski wajah se actor Ryan Gosling ne SNL par ek poora viral sketch banaya. Woh font kaunsa tha?",
+      "options": [
+        "Comic Sans MS",
+        "Papyrus",
+        "Brush Script",
+        "Curlz MT"
+      ],
+      "correctIndex": 1,
+      "punchline": "$250 Million ka movie budget, 10 saal ki VFX research... aur movie ke title ke liye graphic designer ne MS Word khola, drop-down mein Papyrus select kiya aur chhutti pe chala gaya! (Avatar 2 mein unhone chupchaap custom font 'Toruk' banwaya).",
+      "takeaway": "System default fonts use karne se aapka billion-dollar product bhi sasta local spa pamphlet lag sakta hai."
+    },
+    {
+      "id": "r2t2",
+      "category": "Nuclear UX Fail",
+      "incident": "January 2018 mein Hawaii ke har citizen ke phone par emergency alert baja: \"BALLISTIC MISSILE THREAT INBOUND. SEEK IMMEDIATE SHELTER. THIS IS NOT A DRILL.\" 38 minute tak log bunkers mein chhup rahe the. Asli culprit kya tha?",
+      "options": [
+        "Ek hacker ne Hawaii ka alert server hack kar liya tha",
+        "Ek intern ne shift khatam hone ki jaldi mein keyboard pe haath maar diya",
+        "Ek terrible legacy UI jismein do indentical text links ek ke neeche ek the",
+        "Satellite ka GPS glitch ho gaya tha"
+      ],
+      "correctIndex": 2,
+      "punchline": "Socho! Ek hi list mein 'Drill' aur 'End of the World' bina red button, bina icon, bina warning modal ke ek ke neeche ek chipke the! Agli baar koi bole 'UI hierarchy se kya hi farq padta hai', yeh incident unke muh pe maar dena.",
+      "takeaway": "Destructive actions ke liye visual separation, clear microcopy, aur intentional friction life-saving hoti hai."
+    },
+    {
+      "id": "r2t3",
+      "category": "₹4 Crore Ka Kalesh",
+      "incident": "2012 London Olympics ka jagged neon logo famous agency Wolff Olins ne design kiya aur £400,000 (~₹4 Crore) charge kiye. Launch ke turant baad is ek logo ne kya-kya hungama machaya?",
+      "options": [
+        "Uski flashy animated reveal video dekh ke kuch viewers ko photosensitive epileptic seizures trigger ho gaye",
+        "Iran ne officially complain kiya ki logo ko dhyaan se dekho toh woh \"ZION\" likha hua lagta hai",
+        "Internet ne usko The Simpsons ki Lisa Simpson ke ek NSFW meme se compare kar diya",
+        "All of the above"
+      ],
+      "correctIndex": 3,
+      "punchline": "₹4 Crore mein triple Dhamaka! Medical emergency, international geopolitical protest, aur cartoon meme — ek hi JPG file mein teeno achieve karna koi chhota talent nahi hai!",
+      "takeaway": "Accessibility testing (motion/flash safety) aur squint/cultural checks launch se pehle mandatory hain."
+    },
+    {
+      "id": "r2t4",
+      "category": "Dead Turtle Ergonomics",
+      "incident": "2015 mein Apple ne jab Magic Mouse 2 launch kiya, toh poori tech aur design community ne uske ek feature ko \"ulte pade hue kachhue (dead turtle)\" se compare karke roast kiya. Woh design decision kya tha?",
+      "options": [
+        "Mouse mein sirf ek button tha, scroll wheel gayab tha",
+        "Charging port mouse ke bilkul neeche laga diya gaya tha",
+        "Mouse ka shape triangle tha taaki haath mein fit na ho",
+        "Battery khatam hone par mouse zor-zor se beep karta tha"
+      ],
+      "correctIndex": 1,
+      "punchline": "Aesthetics itne important the ki Jony Ive ne kaha — 'Beshak user kaam chhod ke baith jaye, par mouse ke front pe ek chhota sa hole nahi dikhna chahiye!' Aur 9 saal baad USB-C update mein bhi Apple ne port neeche hi rakha — peak ego!",
+      "takeaway": "Form should never completely murder Function. Usability ko sacrifice karne se product meme ban jata hai."
+    },
+    {
+      "id": "r2t5",
+      "category": "Juice Pilla Do",
+      "incident": "Silicon Valley ke hardware startup Juicero ne $120 Million raise kiye ek $400–$700 ke Wi-Fi-connected, QR-scanning cold-press juicer ke liye. 2017 mein Bloomberg journalists ne ek 30-second video mein is company ko duba diya. Video mein kya tha?",
+      "options": [
+        "Machine se juice ki jagah sirf garam paani nikal raha tha",
+        "Unhone haatho se daba kr machine se jyada juice nikal kr dikhaya tha",
+        "Machine bina Wi-Fi ke on hi nahi hoti thi aur fridge mein blast ho gayi",
+        "Packets ke andar regular Tropicana bhara hua tha"
+      ],
+      "correctIndex": 1,
+      "punchline": "$120 Million ki engineering, 4 ton ka hydraulic press, cloud connectivity... aur usko hara diya insaan ke do haathon ne! Over-engineering ka sabse bada monument!",
+      "takeaway": "Pehle validate karo ki problem real hai ya nahi. Over-designed solution for a fake problem hamesha fail hota hai."
+    },
+    {
+      "id": "r2t6",
+      "category": "Dark Pattern Dacoits",
+      "incident": "US Federal Trade Commission (FTC) ke lawsuit mein khulasa hua ki Amazon ke employees ne internally Amazon Prime cancellation flow ko ek famous Greek epic poem ka nickname diya tha — kyunki bahar nikalna 4 pages aur 6 clicks ka safar tha. Kya naam tha?",
+      "options": [
+        "Project Labyrinth",
+        "Project Iliad",
+        "Project Retention",
+        "Project Bermuda Triangle"
+      ],
+      "correctIndex": 1,
+      "punchline": "Sign up karne ke liye 1 click, aur cancel karne ke liye Mahabharat! Employees khud jaante the ki user rasta bhool ke thak jayega aur membership chalu reh jayegi. Ab duniya bhar mein 'Click-to-Cancel' laws aa rahe hain.",
+      "takeaway": "Dark patterns short-term metrics badhate hain, par long-term brand trust aur legal safety dono khatam kar dete hain."
+    },
+    {
+      "id": "r2t7",
+      "category": "Ek Tweet, ₹10,000 Crore Saaf",
+      "incident": "2018 mein Snapchat ne ek massive UI redesign launch kiya jismein doston ki Stories aur DMs ko ek confusing algorithmic feed mein mix kar diya. 1.2M petition signatures ke baad ek celebrity ke sirf ek tweet ne Snap ki market value ek din mein $1.3 Billion (~₹10,000 Crore+) gira di. Woh kaun thi?",
+      "options": [
+        "Taylor Swift",
+        "Kylie Jenner ",
+        "Kim Kardashian",
+        "Selena Gomez"
+      ],
+      "correctIndex": 1,
+      "punchline": "Ek 11-word ke tweet ne ₹10,000 Crore uda diye! Snapchat ke PMs us din soch rahe honge — 'Bhai purana Figma file archive se wapas nikaalo, jaldi!'",
+      "takeaway": "Muscle memory ko bina user research aur gradual rollout ke todna product suicide ho sakta hai."
+    },
+    {
+      "id": "r2t8",
+      "category": "Santre Ki Aatma",
+      "incident": "2009 mein Tropicana ne apne iconic \"orange with a straw\" packaging ko $35 Million ke rebrand mein hata kar ek clean, ultra-minimalist orange juice glass laga diya. Sirf 2 mahine mein kya result aaya?",
+      "options": [
+        "Sales 40% badh gayi aur unhe Cannes Lions Design Grand Prix mila",
+        "Customers supermarket mein apna favourite juice pehchaan hi nahi paaye",
+        "Logon ne usse dishwashing liquid samajh ke khareedna band kar diya",
+        "PepsiCo ne design team ko award diya"
+      ],
+      "correctIndex": 1,
+      "punchline": "Minimalism ke chakkar mein brand ki poori pehchaan uda di! Customer grocery store mein 2 second mein shelf scan karta hai — usse art gallery nahi, 'santre mein pipe' dikhna chahiye tha!",
+      "takeaway": "Rebrand karte waqt Distinctive Brand Assets (jo customer ke subconscious mein base hain) ko kabhi mat maaro."
+    },
+    {
+      "id": "r2t9",
+      "category": "Chhote Font Ka Bada Kaand",
+      "incident": "2017 ke Oscars mein live TV par duniya ka sabse bada stage blunder hua jab Moonlight ki jagah galti se La La Land ko Best Picture winner announce kar diya gaya. Accountant ne galat envelope pakda diya tha, par presenters Warren Beatty aur Faye Dunaway ko card padh kar bhi turant galti kyun nahi dikhi?",
+      "options": [
+        "Card par winner ka naam ulta print ho gaya tha",
+        "Card pr movie ka naam La La Land beech mein huge print ho gya tha",
+        "Ek royal crown se jo fast food ka king dikhata hai",
+        "Ek smiling face se jo dopamine release karta hai"
+      ],
+      "correctIndex": 1,
+      "punchline": "Poori La La Land team stage par chadh ke emotional speech de chuki thi, aur tab pata chala ki bhai font size aur low contrast ki wajah se galat movie jeet gayi! Agle saal Oscars ne literally card redesign karke category name sabse upar BOLD aur HUGE karwaya!",
+      "takeaway": "Poor visual hierarchy aur low color contrast sirf aesthetic flaws nahi hain — yeh poori duniya ke saamne live bezatti kara sakte hain."
+    }
+  ],
+  "r3": [
+    {
+      "id": "r3q1",
+      "tag": "Rapid-Fire Q1",
+      "headline": "Why We Look Stupid at Cafes",
+      "incident": "UX ke godfather Don Norman ke naam par ek famous design term hai — \"Norman Door\". Iska exact matlab kya hota hai?",
+      "options": [
+        "Ek smart door jo Face-ID se khulta hai",
+        "Ek aisa door jis pr Pull likha ho and Push krne se khulta ho",
+        "Apple headquarters ka glass door jisse log baar-baar takra jate the",
+        "Ek aisa door jo sirf left-handed logon ke liye bana ho"
+      ],
+      "correctIndex": 1,
+      "punchline": "Agli baar kisi cafe ka glass door galat side dhakka maar ke embarrassed feel karo, toh zor se bolna — 'Meri galti nahi hai, yeh poor affordance aur Norman Door hai!' Log impress ho jayenge.",
+      "takeaway": "Agar kisi product ko use karne ke liye instruction sticker ('PUSH') lagana pade, toh design fail hai."
+    },
+    {
+      "id": "r3q2",
+      "tag": "Rapid-Fire Q2",
+      "headline": "1 Million Dollar Paper",
+      "incident": "2008 mein Pepsi ne apne naye smiley-wave logo ke liye Arnell Group ko $1 Million diye. Agency ne logo justify karne ke liye ek 27-page ki PDF di thi jiska naam tha \"Breathtaking\". Us PDF mein unhone Pepsi logo ko kis-kis cheez se compare kiya tha?",
+      "options": [
+        "Sirf Coca-Cola aur Sprite ke logos se",
+        "Pepsi Gravitational Pull se",
+        "Ek football aur beach ball se",
+        "Yeh completely fake story hai, aisi koi PDF exist nahi karti"
+      ],
+      "correctIndex": 1,
+      "punchline": "Literally 27 pages mein universe ka physics aur Da Vinci chipka diya ek chhote se wave ko justify karne ke liye! Next time client bole 'itna mehenga kyun?', toh logo ke upar Golden Ratio ke 14 circles draw karke bhej dena.",
+      "takeaway": "Great pitch decks value dikhate hain — par over-the-top jargon designers ke beech meme ban jata hai."
+    },
+    {
+      "id": "r3q3",
+      "tag": "Rapid-Fire Q3",
+      "headline": "The \"NoPhone Air\" — Real Product Ya Host Ki Bakwas?",
+      "incident": "Ek product launch hua tha jiska naam tha \"NoPhone Air\" — jo literally ek transparent plastic ka tukda tha phone ke shape mein, jismein na screen thi, na battery, na camera, na Bluetooth — bas phone addiction chhudane ke liye! Sachayi kya hai?",
+      "options": [
+        "100% Fake — Host ne abhi chai peete waqt banaya hai",
+        "100% Real — aur isne Kickstarter par $18,000+ se zyada funding raise ki thi aur hazaron logon ne sach mein khareeda!",
+        "Yeh sirf Black Mirror ke ek episode ka prop tha",
+        "Yeh Apple ka April Fools prank tha"
+      ],
+      "correctIndex": 1,
+      "punchline": "Logon ne literally hawa aur transparent acrylic ke liye paise diye taaki haath khaali na lage! Isse pata chalta hai — agar packaging aur positioning sahi ho, toh kuch bhi bik sakta hai.",
+      "takeaway": "Design sirf utility nahi, human habits aur emotional reassurance ke aas-paas bhi kaam karta hai."
+    },
+    {
+      "id": "r3q4",
+      "tag": "Rapid-Fire Q4",
+      "headline": "Mera piya ghar aaya Oo Ram ji",
+      "incident": "2010 mein fashion giant Gap ne apna iconic navy-blue square logo hata kar ek plain black Helvetica text + chhota blue gradient square launch kiya. Social media par itni bezatti hui ki Gap ne purana logo kitne time mein wapas le aaya?",
+      "options": [
+        "6 Mahine baad",
+        "1 Mahine baad",
+        "Sirf 6 Din baad",
+        "24 Ghante ke andar"
+      ],
+      "correctIndex": 2,
+      "punchline": "6 din! Logon ka gym resolution isse zyada chalta hai! Poora $100 Million ka estimated rebrand effort ek hafte se pehle hi dustbin mein chala gaya.",
+      "takeaway": "Legacy brands ko overnight shock-rebrand dene se pehle community testing aur soft rollout zaroori hai."
+    }
+  ],
+  "r4": {
+    "id": "r4q1",
+    "categoryTitle": "Ek Galti Ki Keemat: ₹7,500 Crore",
+    "headline": "🏆 Final Wager • \"Ek Galti Ki Keemat: ₹7,500 Crore\"",
+    "incident": "August 2020 mein duniya ke sabse bade banks mein se ek — Citibank — ne Revlon ke lenders ko sirf ~$7.8 Million ka interest bhejna tha, lekin galti se poora $900 Million (~₹7,500 Crore) transfer kar diya! US federal court ne jab investigation ki, toh asli wajah kya nikli?",
+    "options": [
+      "Bank ke employee ne galti se 2 extra zeroes type kar diye the",
+      "Bank ke employee ne galti se 2 checkbox blank chd diya tha",
+      "Ek ransomware virus ne payment amount badal diya tha",
+      "Intern ne 'Pay All' button pe double-click kar diya tha"
+    ],
+    "correctIndex": 1,
+    "punchline": "₹7,500 Crore ka nuksaan — ek terrible checkbox UI ki wajah se! Software itna counter-intuitive tha ki sirf interest bhejne ke liye bhi 'Principal' pe tick lagana padta tha! Judge ne khud court mein Flexcube ka screenshot dikha ke kaha ki 'yeh interface kisi ko bhi confuse kar dega!'",
+    "takeaway": "Bad UX sirf ugly nahi hota — bad UX companies ko hazaron crore ka chuna laga sakta hai. Good UX is serious business!"
+  },
+  "awards": [
+    {
+      "medal": "🥇",
+      "place": "1st Place",
+      "title": "Chief Design Detective",
+      "subtitle": "Lifetime immunity from \"Make the Logo Bigger\" emails"
+    },
+    {
+      "medal": "🥈",
+      "place": "2nd Place",
+      "title": "Senior Jugaad Strategist",
+      "subtitle": "Awarded for surviving without Ctrl+Z"
+    },
+    {
+      "medal": "🥉",
+      "place": "3rd Place",
+      "title": "Confidently Wrong Visionary",
+      "subtitle": "Client pitch mein full marks, facts mein thoda scope of improvement!"
+    }
+  ],
+  "outro": {
+    "script": "I hope aaj aapko hassi bhi aayi hogi aur yeh bhi realize hua hoga ki UI/UX aur Graphic Design sirf sundar screens banana nahi hai — yeh psychology, business, ethics, aur real-world impact hai. Agle session mein milte hain! Tab tak Cmd + S dabate rehna, checkboxes dhyaan se design karna, aur clients ko pyaar se handle karna. Good night!"
+  }
+}
